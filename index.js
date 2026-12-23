@@ -1,39 +1,21 @@
-//for(let i=1;i<=5;i++){
-  //  console.log(i);
+//function saymyname(){
+  //  console.log("anshu");
 //}
-//for(let i=0;i<=6;i++){
-  //  if(i==4) break;
-    //else{
-      //  console.log(i);
-    //}
+//saymyname();
+//function getAverage(num1,num2){
+  //  let avg =(num1+num2)/2;
+    //console.log("AVG:",avg);
 //}
-//for(let i=0;i<=4;i++){
-  //  if(i==3) continue;
-    //else{
-      //  console.log(i);
-    //}
+//getAverage(4,5);
+//function myfullname(firstname,lastname){
+  //  let fullname = firstname+" "+lastname;
+    //return fullname;
 //}
-//let i=1;
-//while(i<=6){
-  //  console.log(i);
-    ////i++;
-//}
-//let firstname ="anshu";
-//let lastname ='anshu';
-//let name =`anshu  
-//yadav`;
-//console.log(name);
-//let firstname = new String("anshuu yadavv");
-//console.log(firstname)
-//let op1 =`english`;
-//let op2 =`hindi`;
-//let finalans=`${op1}+${op2}`;
-//console.log(finalans);
-//console.log(op1.toUpperCase());
-//let str ="anshu yadav"
-//console.log(str.substring(2));
-let sentence ="hello jee \"kaise \ho";
-console.log(sentence);
-let words = sentence.split(" ");
-console.log(words);
-console.log(words.join(','));
+//let fullname= myfullname( "anshu","yadav");
+//console.log("my fullname is:",fullname);
+let getexp =(x,y) =>{
+    let ans=x**y;
+    return ans;
+}
+let ans = getexp(2,3);
+console.log(ans);
